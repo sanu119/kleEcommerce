@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 const connectDB = async () => {
-    const uri = 'mongodb+srv://supriyathorushe964_db_user:6rC7UMbEatGz9IpO@cluster0.knqaa6d.mongodb.net/kleEcomm?retryWrites=true&w=majority';
+    const uri = process.env.MONGODB_URL;
 
     if (!uri) {
         console.error('Database is not connected: MONGODB_URL is missing from .env');
